@@ -1,0 +1,9 @@
+doc_id,ham_karakter,temiz_karakter,header_footer_silindi,kisa_satir_silindi,azalma_yuzde
+higm_bsmv_haksiz_sart_degil,5823,5405,8,1,7.2
+higm_derdestlik_icra_hakem_heyeti,11080,10544,11,1,4.8
+higm_hakem_heyeti_isim_hatasi,9711,9175,11,1,5.5
+higm_hakem_heyeti_teblig_tarihi,8175,7675,9,3,6.1
+higm_kesin_sure_ihtarat_usulsuz,8656,8120,11,1,6.2
+higm_organizasyon_ucreti_haksiz_sart_degil,12258,11604,14,1,5.3
+higm_organizasyon_ucreti_iade_edilemez,11574,10930,14,1,5.6
+higm_saglayici_bayi_musterek_sorumluluk,6495,6077,8,1,6.4

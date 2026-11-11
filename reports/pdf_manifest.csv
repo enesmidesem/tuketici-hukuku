@@ -1,0 +1,61 @@
+doc_id,kaynak,document_type,source,title,esas_no,karar_no,karar_tarihi,skip_first,skip_last,page_count,kept_pages,kisa_sayfa,tuketici_sayfa,char_count,status
+aym:aym_2016_161,aym,aym_karari,aym_norm_denetimi,,2015/73,2016/161,12/10/2016,0,0,21,21,0,2,57507,ok
+aym:aym_2017_156,aym,aym_karari,aym_norm_denetimi,,2016/162,2017/156,15/11/2017,0,0,5,5,0,4,12382,ok
+aym:aym_2017_93,aym,aym_karari,aym_norm_denetimi,,2017/23,2017/93,12/4/2017,0,0,6,6,0,5,14976,ok
+aym:aym_2018_67,aym,aym_karari,aym_norm_denetimi,,2018/40,2018/67,31/5/2018,0,0,9,9,0,1,22401,ok
+aym:aym_2019_83,aym,aym_karari,aym_norm_denetimi,,2019/99,2019/83,14/11/2019,0,0,5,5,1,4,11983,ok
+aym:aym_2020_54,aym,aym_karari,aym_norm_denetimi,,2020/60,2020/54,1/10/2020,0,0,54,54,0,9,178789,ok
+aym:aym_2023_152,aym,aym_karari,aym_norm_denetimi,,2022/70,2023/152,13/9/2023,0,0,12,12,0,11,39924,ok
+aym:aym_2023_181,aym,aym_karari,aym_norm_denetimi,,2020/73,2023/181,26/10/2023,0,0,14,14,0,9,47971,ok
+aym:aym_2024_133,aym,aym_karari,aym_norm_denetimi,,2024/137,2024/133,23/7/2024,0,0,3,3,0,3,6698,ok
+aym:aym_2026_35,aym,aym_karari,aym_norm_denetimi,,2024/229,2026/35,12/2/2026,0,0,25,25,1,13,81543,ok
+aym:aym_2026_42,aym,aym_karari,aym_norm_denetimi,,2024/187,2026/42,12/2/2026,0,0,14,14,0,14,50386,ok
+aym:aym_2026_50,aym,aym_karari,aym_norm_denetimi,,2024/146,2026/50,26/2/2026,0,0,22,22,0,9,81714,ok
+higm:higm_bsmv_haksiz_sart_degil,higm,higm_karari,higm_adalet_gov_tr,BSMV'nin tüketiciye yansıtılmasının haksız şart olmaması,,,,0,0,2,2,0,2,5823,ok
+higm:higm_derdestlik_icra_hakem_heyeti,higm,higm_karari,higm_adalet_gov_tr,İcra takibi ile hakem heyeti başvurusunun derdestlik oluşturmaması,,,,0,0,3,3,0,3,11080,ok
+higm:higm_hakem_heyeti_isim_hatasi,higm,higm_karari,higm_adalet_gov_tr,Karar tutanağında başvuranın adının yanlış yazılması,,,,0,0,3,3,0,3,9711,ok
+higm:higm_hakem_heyeti_teblig_tarihi,higm,higm_karari,higm_adalet_gov_tr,Hakem heyeti kararının tebliğ tarihinin ihtilaflı olması,,,,0,0,3,3,0,2,8175,ok
+higm:higm_kesin_sure_ihtarat_usulsuz,higm,higm_karari,higm_adalet_gov_tr,Usulüne uygun olmayan kesin süre ihtaratının sonuç doğurmaması,,,,0,0,3,3,0,2,8656,ok
+higm:higm_organizasyon_ucreti_haksiz_sart_degil,higm,higm_karari,higm_adalet_gov_tr,Organizasyon ücreti dışı tutarın 6 ay içinde iadesinin haksız şart olmaması,,,,0,0,4,4,0,3,12258,ok
+higm:higm_organizasyon_ucreti_iade_edilemez,higm,higm_karari,higm_adalet_gov_tr,6361 sayılı Kanun'a göre organizasyon ücreti iadesine karar verilemeyeceği,,,,0,0,4,4,0,3,11574,ok
+higm:higm_saglayici_bayi_musterek_sorumluluk,higm,higm_karari,higm_adalet_gov_tr,Sağlayıcı ve bayinin ayıplı hizmetten müteselsil sorumluluğu,,,,0,0,2,2,0,2,6495,ok
+mevzuat:kanun_6502,mevzuat,mevzuat,mevzuat_gov_tr,6502 sayılı Tüketicinin Korunması Hakkında Kanun,,,,0,0,53,53,0,49,137820,ok
+mevzuat:kanun_7223_urun_guvenligi,mevzuat,mevzuat,mevzuat_gov_tr,7223 sayılı Ürün Güvenliği ve Teknik Düzenlemeler Kanunu,,,,0,0,18,18,0,2,46899,ok
+mevzuat:kilavuz_fiyat_indirim,mevzuat,mevzuat,mevzuat_gov_tr,Fiyat Bilgisi İçeren Reklamlar ile İndirimli Satış Reklamları ve Ticari Uygulamaları Hakkında Kılavuz,,,,0,0,7,7,0,6,21371,ok
+mevzuat:kilavuz_sosyal_medya_etkileyici,mevzuat,mevzuat,mevzuat_gov_tr,Sosyal Medya Etkileyicileri Tarafından Yapılan Ticari Reklam ve Haksız Ticari Uygulamalar Hakkında Kılavuz,,,,0,0,4,4,0,4,8917,ok
+mevzuat:teb_finansal_tuketici_ucretleri,mevzuat,mevzuat,mevzuat_gov_tr,Finansal Tüketicilerden Alınacak Ücretlere İlişkin Usul ve Esaslar Hakkında Tebliğ,,,,0,0,6,6,0,6,22587,ok
+mevzuat:teb_hakem_parasal_sinir,mevzuat,mevzuat,mevzuat_gov_tr,Tüketici Hakem Heyetleri parasal sınırlarının artırılmasına ilişkin Tebliğ,,,,0,0,1,1,0,1,2139,ok
+mevzuat:teb_uygunluk_denetimi,mevzuat,mevzuat,mevzuat_gov_tr,Bazı Tüketici Ürünlerinde Uygunluk Denetimi Tebliği,,,,0,0,4,4,0,4,24327,ok
+mevzuat:yon_abonelik,mevzuat,mevzuat,mevzuat_gov_tr,Abonelik Sözleşmeleri Yönetmeliği,,,,0,0,4,4,0,3,19167,ok
+mevzuat:yon_ayakkabi_etiketleme,mevzuat,mevzuat,mevzuat_gov_tr,Ayakkabı Malzemeleri Etiketleme Yönetmeliği,,,,0,0,2,2,0,2,6789,ok
+mevzuat:yon_cerceve_piyasa_gozetimi,mevzuat,mevzuat,mevzuat_gov_tr,Ürünlerin Piyasa Gözetimi ve Denetimine Dair Çerçeve Yönetmelik,,,,0,0,21,21,0,5,54396,ok
+mevzuat:yon_deterjanlar,mevzuat,mevzuat,mevzuat_gov_tr,Deterjanlar Hakkında Yönetmelik,,,,0,0,5,5,0,3,23375,ok
+mevzuat:yon_devre_tatil,mevzuat,mevzuat,mevzuat_gov_tr,Devre Tatil ve Uzun Süreli Tatil Hizmeti Sözleşmeleri Yönetmeliği,,,,0,0,8,8,0,8,24817,ok
+mevzuat:yon_finansal_mesafeli,mevzuat,mevzuat,mevzuat_gov_tr,Finansal Hizmetlere İlişkin Mesafeli Sözleşmeler Yönetmeliği,,,,0,0,6,6,1,6,15610,ok
+mevzuat:yon_fiyat_etiketi,mevzuat,mevzuat,mevzuat_gov_tr,Fiyat Etiketi Yönetmeliği,,,,0,0,5,5,1,4,14770,ok
+mevzuat:yon_garanti_belgesi,mevzuat,mevzuat,mevzuat_gov_tr,Garanti Belgesi Yönetmeliği,,,,0,0,6,6,0,3,18499,ok
+mevzuat:yon_genel_urun_guvenligi,mevzuat,mevzuat,mevzuat_gov_tr,Genel Ürün Güvenliği Yönetmeliği,,,,0,0,4,4,0,4,24327,ok
+mevzuat:yon_hakem_heyetleri,mevzuat,mevzuat,mevzuat_gov_tr,Tüketici Hakem Heyetleri Yönetmeliği,,,,0,0,10,10,1,9,31148,ok
+mevzuat:yon_haksiz_sartlar,mevzuat,mevzuat,mevzuat_gov_tr,Tüketici Sözleşmelerindeki Haksız Şartlar Hakkında Yönetmelik,,,,0,0,2,2,0,2,10817,ok
+mevzuat:yon_is_yeri_disinda,mevzuat,mevzuat,mevzuat_gov_tr,İş Yeri Dışında Kurulan Sözleşmeler Yönetmeliği,,,,0,0,8,8,1,8,20903,ok
+mevzuat:yon_konut_finansmani,mevzuat,mevzuat,mevzuat_gov_tr,Konut Finansmanı Sözleşmeleri Yönetmeliği,,,,0,0,9,9,0,8,31613,ok
+mevzuat:yon_mesafeli_sozlesmeler,mevzuat,mevzuat,mevzuat_gov_tr,Mesafeli Sözleşmeler Yönetmeliği,,,,0,0,10,10,0,9,33642,ok
+mevzuat:yon_on_odemeli_konut,mevzuat,mevzuat,mevzuat_gov_tr,Ön Ödemeli Konut Satışları Hakkında Yönetmelik,,,,0,0,5,5,0,5,16536,ok
+mevzuat:yon_oyuncak_guvenligi,mevzuat,mevzuat,mevzuat_gov_tr,Oyuncak Güvenliği Yönetmeliği,,,,0,0,11,11,0,5,56144,ok
+mevzuat:yon_paket_tur,mevzuat,mevzuat,mevzuat_gov_tr,Paket Tur Sözleşmeleri Yönetmeliği,,,,0,0,3,3,0,1,17610,ok
+mevzuat:yon_piyasa_gozetimi_denetimi,mevzuat,mevzuat,mevzuat_gov_tr,Ticaret Bakanlığı Piyasa Gözetimi ve Denetimi Yönetmeliği,,,,0,0,5,5,0,4,32563,ok
+mevzuat:yon_promosyon_uygulamalari,mevzuat,mevzuat,mevzuat_gov_tr,Süreli Yayın Kuruluşlarınca Düzenlenen Promosyon Uygulamalarına İlişkin Yönetmelik,,,,0,0,2,2,1,1,5073,ok
+mevzuat:yon_satis_sonrasi,mevzuat,mevzuat,mevzuat_gov_tr,Satış Sonrası Hizmetler Yönetmeliği,,,,0,0,18,18,0,3,36732,ok
+mevzuat:yon_taksitle_satis,mevzuat,mevzuat,mevzuat_gov_tr,Taksitle Satış Sözleşmeleri Hakkında Yönetmelik,,,,0,0,4,4,0,3,10596,ok
+mevzuat:yon_tanitma_kullanma,mevzuat,mevzuat,mevzuat_gov_tr,Tanıtma ve Kullanma Kılavuzu Yönetmeliği,,,,0,0,2,2,0,2,9339,ok
+mevzuat:yon_tekstil_etiketleme,mevzuat,mevzuat,mevzuat_gov_tr,Tekstil Elyaf İsimleri ve Etiketleme Yönetmeliği,,,,0,0,4,4,1,2,20449,ok
+mevzuat:yon_ticari_reklam,mevzuat,mevzuat,mevzuat_gov_tr,Ticari Reklam ve Haksız Ticari Uygulamalar Yönetmeliği,,,,0,0,16,16,0,16,60446,ok
+mevzuat:yon_tuketici_kredisi,mevzuat,mevzuat,mevzuat_gov_tr,Tüketici Kredisi Sözleşmeleri Yönetmeliği,,,,0,0,12,12,1,11,42364,ok
+mevzuat:yon_yenilenmis_urun,mevzuat,mevzuat,mevzuat_gov_tr,Yenilenmiş Ürünlerin Satışı Hakkında Yönetmelik,,,,0,0,8,8,0,6,22396,ok
+tbmm:tbmm_kanun_6502_orijinal,tbmm,kanun_gerekcesi,tbmm,6502 sayılı Kanun'un 2013 tarihli tasarısı ve madde gerekçeleri,,,,4,0,223,219,0,210,728272,ok_cached
+tbmm:tbmm_kanun_7061,tbmm,kanun_gerekcesi,tbmm,7061 sayılı Kanun teklifi ve gerekçesi,,,,2,1,79,76,76,0,0,too_short_or_empty
+tbmm:tbmm_kanun_7392,tbmm,kanun_gerekcesi,tbmm,7392 sayılı Kanun teklifi ve gerekçesi,,,,5,0,20,15,0,15,52241,ok_cached
+tbmm:tbmm_kanun_7499,tbmm,kanun_gerekcesi,tbmm,7499 sayılı Kanun teklifi ve gerekçesi,,,,13,0,51,38,1,2,133923,ok_cached
+tbmm:tbmm_kanun_7511,tbmm,kanun_gerekcesi,tbmm,7511 sayılı Kanun teklifi ve gerekçesi,,,,9,0,24,15,0,7,49992,ok_cached
+tbmm:tbmm_kanun_7529,tbmm,kanun_gerekcesi,tbmm,7529 sayılı Kanun teklifi ve gerekçesi,,,,8,0,18,10,0,8,31397,ok_cached
+tbmm:tbmm_kanun_7587,tbmm,kanun_gerekcesi,tbmm,7587 sayılı Kanun teklifi ve gerekçesi,,,,8,0,29,21,1,1,70349,ok_cached

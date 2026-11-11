@@ -1,0 +1,9 @@
+# Python 3.14 ile çalıştırıldı (Windows).
+datasets>=2.19          # 01_download: Hugging Face Yargıtay taraması (streaming)
+requests>=2.31          # 01_download: mevzuat / AYM / HİGM indirme
+pyyaml>=6.0             # common: config.yaml okuma
+pdfplumber>=0.11        # 02_extract: PDF'ten metin çıkarma
+datasketch>=1.6         # 05_deduplicate, 22_dedup_inceleme: MinHash + LSH
+transformers>=4.40      # 07, 08, 09, 17, 28: Qwen2.5 tokenizer ile token sayımı (yalnız tokenizer, PyTorch gerekmez)
+langdetect>=1.0.9       # 17_enrich_metadata: dil tespiti
+google-genai>=1.0       # 11_generate_instructions: Gemini API ile instruction üretimi

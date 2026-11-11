@@ -1,0 +1,9 @@
+﻿kategori,train,validation,test,toplam,yuzde,hedef,kalan
+durum_hak_cozum,859,43,60,962,29.3,1000,38
+kapsam_disi,188,5,7,200,6.1,200,0
+karar_ozet,312,18,17,347,10.6,400,53
+karsilastirma,224,14,17,255,7.8,400,145
+senaryo_analiz,180,4,7,191,5.8,200,9
+sure_sayi_kosul,453,25,32,510,15.6,600,90
+surec_adim,341,19,26,386,11.8,400,14
+tanim_aciklama,376,21,30,427,13.0,800,373

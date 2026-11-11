@@ -1,0 +1,9 @@
+{
+  "baslangic": 3042,
+  "tam_kopya": 60,
+  "yakin_kopya": 238,
+  "final": 2744,
+  "jaccard_esik": 0.83,
+  "aday_esik": 0.73,
+  "yontem": "MinHash(5-kelime shingle, 128 perm, seed=1) + LSH aday + gercek Jaccard dogrulama, uzundan kisaya"
+}

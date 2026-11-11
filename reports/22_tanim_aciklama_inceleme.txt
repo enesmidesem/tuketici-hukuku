@@ -1,0 +1,92 @@
+AŞAĞIDAKİ 22 'tanim_aciklama' ÖRNEĞİNİ İNCELEYİP, HER BİRİ İÇİN ŞU 5 KRİTERİ E/H OLARAK NOT EDİN:
+1. Talimat Anlaşılır mı? | 2. Cevap Karşılıyor mu? | 3. Kaynakla Tutarlı mı? | 4. Tür Doğru mu? | 5. Dil Uygun mu?
+========================================================================================================================
+
+ÖRNEK NO: 1
+Soru (Instruction): Devre mülk satış vaadi sözleşmelerinde tüketicinin hakları nelerdir?
+Cevap (Response): Tüketici, imzalanan devre mülk satış vaadi sözleşmelerinden kanuni süresi içinde noter aracılığıyla gönderdiği ihtarname ile cayma hakkını kullanabilmektedir. Bu hakkın kullanılması durumunda, sözleşmenin iptali ile birlikte ödenen bedelin ve yapılan masrafların kesintisiz olarak iadesi talep edilebilmektedir.
+--------------------------------------------------------------------------------
+ÖRNEK NO: 2
+Soru (Instruction): Haksız şart nedir?
+Cevap (Response): Haksız şart, tüketici sözleşmelerinde tüketiciye karşı tek taraflı olarak yerleştirilen ve taraflar arasındaki hak ve yükümlülük dengesini tüketici aleyhine ciddi biçimde bozan sözleşme koşullarıdır. Metindeki olayda, banka sözleşmesindeki rehin ve takas yetkisi mahkeme tarafından incelenmiş ancak haksız şart niteliğinde görülmemiştir.
+--------------------------------------------------------------------------------
+ÖRNEK NO: 3
+Soru (Instruction): Tüketici kanununda satıcı kavramı nasıl tanımlanmıştır?
+Cevap (Response): Kanun kapsamındaki satıcı tanımı, kamu tüzel kişileri de kapsayacak şekilde ticari veya mesleki faaliyetleri çerçevesinde tüketicilere mal arz eden tüm gerçek veya tüzel kişileri ifade eder. Bu tanım, satıcının mesleki veya ticari bir amaçla hareket etmesini zorunlu kılar.
+--------------------------------------------------------------------------------
+ÖRNEK NO: 4
+Soru (Instruction): Tüketicinin haricen satın aldığı bağımsız bölümün tapu iptali ve tescili talebiyle açtığı dava nedir?
+Cevap (Response): Bu dava türü, tüketicinin konut edinmek amacıyla harici bir sözleşmeyle satın aldığı ancak adına tescil edilmeyen bağımsız bölümün tapusunun iptal edilerek kendi adına tescil edilmesi istemiyle açtığı tüketici uyuşmazlıklarından biridir. Metne göre bu dava, tüketicinin taraf olduğu bir bağımsız bölüm satış sözleşmesine dayanmaktadır.
+--------------------------------------------------------------------------------
+ÖRNEK NO: 5
+Soru (Instruction): Ayıplı mal davasında gizli ayıp ne anlama gelir?
+Cevap (Response): Gizli ayıp, satın alınan malın ruhsatına ve uygunluk belgesine aykırı şekilde, gerekli projeler yapılmadan ve eksik özelliklerle (örneğin koltuk sayısının sonradan usulüne uygun artırılmamış olması gibi) tüketiciye satılması durumudur. Bu tür kusurlar ilk bakışta fark edilmeyip zaman içinde ortaya çıkabildiği için, tüketicinin haklarını koruyan yasal düzenlemelere konu olur. Mahkeme bu gibi durumlarda, satılan maldaki ayıbın giderilmesine, bedelin iadesine veya araçta meydana gelen değer kaybının tahsiline karar verebilir.
+--------------------------------------------------------------------------------
+ÖRNEK NO: 6
+Soru (Instruction): Tüketici kredisinde haksız şart ne anlama gelir?
+Cevap (Response): Tüketici kredisinde haksız şart, kredi sözleşmelerinde yer alan ve masraf alınacağına dair hüküm bulunmasına rağmen miktar veya oran belirtilmeyen durumları ifade eder. Bu tür hükümler bankalarca tek taraflı dayatıldığından, yapılan kesintilerin piyasa uygulamalarıyla karşılaştırılarak uygunluğunun denetlenmesi gerekir.
+--------------------------------------------------------------------------------
+ÖRNEK NO: 7
+Soru (Instruction): Ayıplı mal davasında gizli ayıp ne anlama gelir?
+Cevap (Response): Gizli ayıp, satın alınan malın ruhsatına ve uygunluk belgesine aykırı şekilde, gerekli projeler yapılmadan ve eksik özelliklerle (örneğin koltuk sayısının sonradan usulüne uygun artırılmamış olması gibi) tüketiciye satılması durumudur. Bu tür kusurlar ilk bakışta fark edilmeyip zaman içinde ortaya çıkabildiği için, tüketicinin haklarını koruyan yasal düzenlemelere konu olur. Mahkeme bu gibi durumlarda, satılan maldaki ayıbın giderilmesine, bedelin iadesine veya araçta meydana gelen değer kaybının tahsiline karar verebilir.
+--------------------------------------------------------------------------------
+ÖRNEK NO: 8
+Soru (Instruction): Finansal hizmetlere ilişkin mesafeli sözleşme ne anlama gelir?
+Cevap (Response): Bu kavram, bankacılık, sigorta, yatırım veya kredi gibi finansal hizmetlerin, taraflar fiziksel olarak bir araya gelmeden, uzaktan iletişim araçları kullanılarak bir pazarlama sistemi çerçevesinde tüketici ile sağlayıcı arasında akdettiği sözleşmeleri ifade eder.
+--------------------------------------------------------------------------------
+ÖRNEK NO: 9
+Soru (Instruction): Ayıplı mal nedir ve tüketicinin bu durumdaki değişim hakkı nasıl açıklanır?
+Cevap (Response): Ayıplı mal, teslim tarihinden itibaren taraflarca kararlaştırılan özelliklere uymayan veya beklenen faydayı sağlamayan maldır. Metne göre, satın alınan araçta sürekli arıza çıkması ve onarımlara rağmen bu sorunun giderilememesi durumunda, tüketici malın yenisiyle değiştirilmesini talep etme hakkına sahiptir. Bu seçimlik hak, aracın gizli ayıplı olması ve beklenen faydayı vermemesi durumunda garanti sözleşmesi kapsamında kullanılabilir.
+--------------------------------------------------------------------------------
+ÖRNEK NO: 10
+Soru (Instruction): Tüketici Sözleşmelerindeki Haksız Şartlar bağlamında haksız şart ne anlama gelir?
+Cevap (Response): Haksız şart, tüketici sözleşmelerinde yer alan ve taraflar arasında müzakere edilmeden konulan, tüketici aleyhine dengesizliğe sebep olan sözleşme hükümleridir. Bu tür şartlar kanunlara ve dürüstlük kuralına aykırı olduğundan tüketicileri bağlamaz ve geçersiz kabul edilir. Metinde de banka tarafından kesintilerin sözleşmede yazılı olmasının tek başına bunların hukuki olduğu anlamına gelmeyeceği, haksız şart niteliği taşıyabileceği vurgulanmıştır.
+--------------------------------------------------------------------------------
+ÖRNEK NO: 11
+Soru (Instruction): Azami tamir süresi nedir ve tüketici hukukundaki önemi nedir?
+Cevap (Response): Azami tamir süresi, bir ürünün garanti süresi içinde arızalanması durumunda yasal olarak belirlenen en uzun onarım süresini ifade eder. Metne göre bu süre, satılan malın arızalanması halinde tüketicinin haklarını kullanabilmesi açısından kritik bir sınırdır. Eğer servis bu süre içinde ürünü onarıp tüketiciye teslim edemezse, tüketici bedel iadesi gibi seçimlik haklarını kullanma hakkına sahip olur.
+--------------------------------------------------------------------------------
+ÖRNEK NO: 12
+Soru (Instruction): Tüketici hukuku bağlamında tüketici kredisi nedir ve bankalar bu süreçte hangi temel sorumluluğa sahiptir?
+Cevap (Response): Tüketici kredisi, tüketicilerin bankalardan belirli bir finansman ihtiyacını karşılamak amacıyla kullandıkları borçlanma türüdür. Metne göre tüketicinin bilgisi ve onayı dışında, dolandırıcılık amaçlı şüpheli kredi başvuruları ve hesap hareketleri gerçekleştirilebilmektedir. Bankalar, bu tür olağandışı ve şüpheli işlemler sırasında müşterilerini zamanında uyarmak ve hesap güvenliğini sağlamakla yükümlüdür.
+--------------------------------------------------------------------------------
+ÖRNEK NO: 13
+Soru (Instruction): Tüketici kredisi ne anlama gelir?
+Cevap (Response): Tüketici kredisi, bankalar tarafından tüketicilerin borçlarını ödemekte zorlanması durumunda taksitlendirme amacıyla kullandırılabilen bir finansman türüdür. Bu kredi türünde, ödenmemiş taksitlerin durumu ve borçlunun yükümlülükleri ilgili kanuni düzenlemelere tabi tutulur.
+--------------------------------------------------------------------------------
+ÖRNEK NO: 14
+Soru (Instruction): Haksız şart nedir ve sözleşmelerdeki yeri nasıldır?
+Cevap (Response): Haksız şart, taraflardan birinin zayıf konumundan yararlanılarak sözleşmeye konulan ve dürüstlük kuralına aykırı olarak tüketici aleyhine dengesizlik yaratan hükümlerdir. Metindeki olayda, tüketicinin sözleşme hükümlerini bilerek kabul etmesi ve uzun süre itiraz etmeden ödeme yapması nedeniyle ilgili bankacılık sözleşmesi hükümleri haksız şart olarak değerlendirilmemiştir. Bu durum, her sözleşme maddesinin otomatik olarak haksız şart sayılamayacağını ve tarafların iradeleri ile tutumlarının önemini gösterir.
+--------------------------------------------------------------------------------
+ÖRNEK NO: 15
+Soru (Instruction): Tüketici hukukunda kampanyalı satışlarda teslimatın veya ifanın hiç ya da gereği gibi yapılmaması durumunda kimler sorumlu tutulur?
+Cevap (Response): İlan ve taahhüt edilen mal veya hizmetlerin hiç ya da gereği gibi teslim edilmemesi durumunda satıcı, sağlayıcı, bayi, acente, imalatçı üretici ve ithalatçı müteselsilen sorumludur. Ancak Yargıtay içtihatlarına göre, üreticinin bu şekilde sorumlu tutulabilmesi için satışın kampanyalı satış kapsamında gerçekleşmiş olması gerekmektedir.
+--------------------------------------------------------------------------------
+ÖRNEK NO: 16
+Soru (Instruction): Tüketici hakem heyetlerine başvuru zorunluluğu nedir?
+Cevap (Response): 6502 Sayılı Kanun'a göre, belirli bir parasal sınırın altında kalan tüketici uyuşmazlıkları için doğrudan mahkemeye başvurmak yerine, ilçe veya il tüketici hakem heyetlerine müracaat edilmesi yasal bir zorunluluktur. Bu sınırların altındaki uyuşmazlıklarda, doğrudan dava açılması halinde mahkemenin dava şartı yokluğundan ret kararı vermesi gerekir.
+--------------------------------------------------------------------------------
+ÖRNEK NO: 17
+Soru (Instruction): Ayıplı konut satışında tüketicinin hakları nelerdir?
+Cevap (Response): Tüketici, konutun taahhüt edilen şekilde inşa edilmemesi veya ortak alanlarında eksiklikler bulunması durumunda ayıpların giderilmesini veya giderim masraflarının tahsilini talep etme hakkına sahiptir. Eğer bu mümkün görülmezse, ayıp ve eksiklikler nedeniyle satış bedelinden indirim yapılmasını isteyebilir.
+--------------------------------------------------------------------------------
+ÖRNEK NO: 18
+Soru (Instruction): Standart sözleşme nedir?
+Cevap (Response): Standart sözleşmeler, tarafların karşılıklı müzakereleri sonucunda oluşmayan, aksine taraflardan biri ya da üçüncü bir kişi tarafından önceden hazırlanan sözleşme türleridir. Bu tür sözleşmelerin içeriğini genellikle genel işlem koşulları oluşturur ve tüketici bu hükümlerin içeriğine etki edemez.
+--------------------------------------------------------------------------------
+ÖRNEK NO: 19
+Soru (Instruction): Kapıdan satışlarda cayma hakkı nedir?
+Cevap (Response): Kapıdan satış sözleşmelerinde tüketici, malı teslim aldığı tarihten itibaren yedi gün içinde herhangi bir gerekçe göstermeksizin ve hiçbir yükümlülük altına girmeden malı reddetme veya sözleşmeden cayma hakkına sahiptir. Kanun koyucu bu hakkın kullanımı için herhangi bir şekil şartı öngörmemiştir. Ancak cayma bildiriminin yasal süre içinde satıcıya yapıldığını ispat etme yükümlülüğü tüketiciye aittir.
+--------------------------------------------------------------------------------
+ÖRNEK NO: 20
+Soru (Instruction): Tüketici hukukunda abone/tüketicilerden fatura ödemeleri sırasında kesilen hizmet bedeli uygulaması nedir?
+Cevap (Response): Tüketicilerin aylık fatura bedellerini kredi kartıyla ödedikleri sırada, şirketler veya ilgili kurumlarca her bir tüketiciden hizmet bedeli adı altında ek bir kesinti yapılması söz konusu olabilmektedir. Mevzuata göre bu tür uygulamalar, tüketicileri koruma amacıyla denetlenmekte ve kart hamillerinden ilave ödeme talep edilmesinin hukuka uygun olup olmadığı yargı mercileri tarafından değerlendirilmektedir.
+--------------------------------------------------------------------------------
+ÖRNEK NO: 21
+Soru (Instruction): Tüketici Hakem Heyeti kararlarının yerine getirilmesi ve sonrasındaki hukuki süreç nasıl işler?
+Cevap (Response): Tüketici Hakem Heyeti kararları, ilamların yerine getirilmesi hakkındaki hükümlere göre infaz edilir. Bu kararların icra yoluyla yerine getirilmesinden sonra, ödenen tutarın geri alınması (istirdadı) yasal olarak mümkün değildir. Bu durum, tüketici hakem heyeti kararlarının infazının hukuki sonuçlarının kesinliğini koruduğunu göstermektedir.
+--------------------------------------------------------------------------------
+ÖRNEK NO: 22
+Soru (Instruction): Tüketici hukukuna göre "tüketici işlemi" kapsamında yer alan taşıma hizmeti nedir?
+Cevap (Response): Taşıma işi, 6502 sayılı Kanun kapsamında tüketici işlemleri arasında değerlendirilen ve bu niteliği gereği doğabilecek uyuşmazlıkların çözümünde özel mahkemelerin görevli olduğu bir hizmet türüdür. Bu tür sözleşmelerin gereği gibi ifa edilmemesinden kaynaklanan uyuşmazlıklar tüketici hukuku çerçevesinde ele alınır.
+--------------------------------------------------------------------------------

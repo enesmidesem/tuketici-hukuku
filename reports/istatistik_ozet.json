@@ -1,0 +1,749 @@
+{
+  "ozet": {
+    "kaynak_sayisi": 5,
+    "ham": 3164,
+    "extraction_basarili": 3164,
+    "extraction_basarisiz": 0,
+    "filtre_sonrasi": 3101,
+    "exact_duplicate": 60,
+    "near_duplicate": 238,
+    "final_dokuman": 2803,
+    "final_kayit": 2816,
+    "toplam_kelime": 2362427,
+    "toplam_karakter": 19031927,
+    "toplam_token": 6620191,
+    "tokenizer": "token_count alanı",
+    "turkce_karakter_payi": 1.0,
+    "instruction_final": 3278
+  },
+  "erime": {
+    "mevzuat": {
+      "ham": 33,
+      "extraction_basarili": 33,
+      "extraction_basarisiz": 0,
+      "temizlik_sonrasi": 33,
+      "filtre_sonrasi": 33,
+      "final_dosya": 33,
+      "exact": 0,
+      "near": 0
+    },
+    "tbmm": {
+      "ham": 6,
+      "extraction_basarili": 6,
+      "extraction_basarisiz": 0,
+      "temizlik_sonrasi": 6,
+      "filtre_sonrasi": 6,
+      "final_dosya": 6,
+      "exact": 0,
+      "near": 0
+    },
+    "aym": {
+      "ham": 12,
+      "extraction_basarili": 12,
+      "extraction_basarisiz": 0,
+      "temizlik_sonrasi": 12,
+      "filtre_sonrasi": 12,
+      "final_dosya": 12,
+      "exact": 0,
+      "near": 0
+    },
+    "higm": {
+      "ham": 8,
+      "extraction_basarili": 8,
+      "extraction_basarisiz": 0,
+      "temizlik_sonrasi": 8,
+      "filtre_sonrasi": 8,
+      "final_dosya": 8,
+      "exact": 0,
+      "near": 0
+    },
+    "yargitay": {
+      "ham": 3105,
+      "extraction_basarili": 3105,
+      "extraction_basarisiz": 0,
+      "temizlik_sonrasi": 3105,
+      "filtre_sonrasi": 3042,
+      "final_dosya": 2744,
+      "exact": 60,
+      "near": 238
+    }
+  },
+  "yargitay_tarama": {
+    "tarih": "2026-10-19",
+    "tamamlandi": true,
+    "taranan": 9820145,
+    "tutulan": 3105,
+    "nedenler": {
+      "too_short": 4202572,
+      "no_consumer_law_in_body": 2870102,
+      "year_cap_reached": 2726062,
+      "procedural_decision": 15617,
+      "kept": 3105,
+      "no_consumer_topic": 2176,
+      "year_out_of_range": 453,
+      "credit_card_amnesty_template": 58
+    },
+    "yil_dagilimi": {
+      "2003": 2,
+      "2004": 1,
+      "2005": 4,
+      "2006": 60,
+      "2007": 60,
+      "2008": 60,
+      "2009": 60,
+      "2010": 60,
+      "2011": 60,
+      "2012": 60,
+      "2013": 60,
+      "2014": 509,
+      "2015": 642,
+      "2016": 370,
+      "2017": 103,
+      "2018": 102,
+      "2019": 69,
+      "2020": 50,
+      "2021": 91,
+      "2022": 92,
+      "2023": 227,
+      "2024": 190,
+      "2025": 160,
+      "2026": 13
+    },
+    "parametreler": {
+      "min_year": 2003,
+      "cutoff_year": 2014,
+      "limit_new": 3000,
+      "limit_old": 60,
+      "min_body_chars": 1500
+    },
+    "dataset": "mrfg/turkish-court-decisions"
+  },
+  "elenme": {
+    "filtreleme:kanun_atfi_yok": 20,
+    "filtreleme:ceza_dairesi": 43,
+    "tekrar_ayiklama:exact_duplicate": 60,
+    "tekrar_ayiklama:near_duplicate": 238
+  },
+  "dedup": {
+    "baslangic": 3042,
+    "tam_kopya": 60,
+    "yakin_kopya": 238,
+    "final": 2744,
+    "jaccard_esik": 0.83,
+    "aday_esik": 0.73,
+    "yontem": "MinHash(5-kelime shingle, 128 perm, seed=1) + LSH aday + gercek Jaccard dogrulama, uzundan kisaya"
+  },
+  "dedup_elle": {
+    "toplam": 30,
+    "e": 30,
+    "h": 0,
+    "bos": 0
+  },
+  "uzunluk": {
+    "dokuman_karakter": {
+      "min": 1480,
+      "medyan": 4367,
+      "ortalama": 6789.841955048163,
+      "p95": 16017.300000000001,
+      "maks": 713626,
+      "n": 2803,
+      "toplam": 19031927
+    },
+    "dokuman_kelime": {
+      "min": 177,
+      "medyan": 539,
+      "ortalama": 842.8209061719587,
+      "p95": 1993.8000000000002,
+      "maks": 89450,
+      "n": 2803,
+      "toplam": 2362427
+    },
+    "dokuman_token": {
+      "min": 499,
+      "medyan": 1515,
+      "ortalama": 2361.823403496254,
+      "p95": 5583.0,
+      "maks": 242848,
+      "n": 2803,
+      "toplam": 6620191
+    },
+    "kayit_token": {
+      "min": 499,
+      "medyan": 1520.5,
+      "ortalama": 2350.920099431818,
+      "p95": 5692.75,
+      "maks": 69284,
+      "n": 2816,
+      "toplam": 6620191
+    },
+    "chunklanan_dokuman": 6
+  },
+  "dil": {
+    "tr": {
+      "kayit": 2816,
+      "karakter": 19031927
+    }
+  },
+  "kaynak": {
+    "yargitay": {
+      "dokuman": 2744,
+      "token": 5690397,
+      "karakter": 16382024
+    },
+    "mevzuat": {
+      "dokuman": 33,
+      "token": 330272,
+      "karakter": 932646
+    },
+    "aym": {
+      "dokuman": 12,
+      "token": 214494,
+      "karakter": 596456
+    },
+    "higm": {
+      "dokuman": 8,
+      "token": 25124,
+      "karakter": 69530
+    },
+    "tbmm": {
+      "dokuman": 6,
+      "token": 359904,
+      "karakter": 1051271
+    }
+  },
+  "subtopic_elle": {
+    "toplam": 60,
+    "e": 48,
+    "h": 12,
+    "bos": 0
+  },
+  "alt_konu": {
+    "genel_diger": {
+      "kayit": 547,
+      "token": 1298018,
+      "karakter": 3723800
+    },
+    "ayipli_mal_hizmet": {
+      "kayit": 893,
+      "token": 2073180,
+      "karakter": 5996744
+    },
+    "finansal_kredi": {
+      "kayit": 516,
+      "token": 1161802,
+      "karakter": 3350105
+    },
+    "konut_paket_tur_devre": {
+      "kayit": 248,
+      "token": 666848,
+      "karakter": 1893564
+    },
+    "haksiz_sart_sozlesme": {
+      "kayit": 220,
+      "token": 456723,
+      "karakter": 1327011
+    },
+    "uyusmazlik_yaptirim": {
+      "kayit": 264,
+      "token": 443621,
+      "karakter": 1261227
+    },
+    "mesafeli_kapida_satis": {
+      "kayit": 60,
+      "token": 181413,
+      "karakter": 522198
+    },
+    "reklam_ticari_uygulama": {
+      "kayit": 36,
+      "token": 255896,
+      "karakter": 734235
+    },
+    "garanti_satis_sonrasi": {
+      "kayit": 32,
+      "token": 82690,
+      "karakter": 223043
+    }
+  },
+  "belge_turu": {
+    "yargitay_karari": 2744,
+    "mevzuat": 33,
+    "aym": 12,
+    "higm": 8,
+    "tbmm": 6
+  },
+  "yil_donem": {
+    "2014–2019": 1487,
+    "2014 öncesi (4077 dönemi)": 462,
+    "2020 ve sonrası": 807,
+    "yıl yok": 47
+  },
+  "split": {
+    "train": {
+      "dokuman": 2521,
+      "kayit": 2534,
+      "token": 5908615
+    },
+    "validation": {
+      "dokuman": 141,
+      "kayit": 141,
+      "token": 346425
+    },
+    "test": {
+      "dokuman": 141,
+      "kayit": 141,
+      "token": 365151
+    }
+  },
+  "split_sizinti_dokuman": 0,
+  "instruction_gorev_kaynak": {
+    "durum_hak_cozum": {
+      "yargitay": 935,
+      "tbmm": 6,
+      "mevzuat": 17,
+      "aym": 3,
+      "higm": 1
+    },
+    "kapsam_disi": {
+      "yargitay": 196,
+      "mevzuat": 3,
+      "higm": 1
+    },
+    "karar_ozet": {
+      "yargitay": 339,
+      "mevzuat": 2,
+      "higm": 1,
+      "aym": 5
+    },
+    "karsilastirma": {
+      "yargitay": 245,
+      "mevzuat": 8,
+      "aym": 1,
+      "tbmm": 1
+    },
+    "senaryo_analiz": {
+      "yargitay": 185,
+      "tbmm": 1,
+      "mevzuat": 4,
+      "higm": 1
+    },
+    "sure_sayi_kosul": {
+      "yargitay": 492,
+      "tbmm": 5,
+      "mevzuat": 10,
+      "aym": 2,
+      "higm": 1
+    },
+    "surec_adim": {
+      "yargitay": 373,
+      "tbmm": 3,
+      "mevzuat": 8,
+      "aym": 1,
+      "higm": 1
+    },
+    "tanim_aciklama": {
+      "yargitay": 410,
+      "tbmm": 5,
+      "mevzuat": 12
+    }
+  },
+  "instruction": {
+    "ham": 3476,
+    "elenen_26": 35,
+    "elenen_28": 198,
+    "elenen_28_neden": {
+      "elle_kontrol_hatali": 47,
+      "talimat_kaynak_tekrar": 2,
+      "baglam_destek_dusuk": 95,
+      "baglam_sayi_yok": 13,
+      "kaynak_destek_dusuk": 41
+    },
+    "final": 3278,
+    "kaynak_dokuman": 1120,
+    "verified": 133,
+    "gorev": {
+      "durum_hak_cozum": 962,
+      "kapsam_disi": 200,
+      "karar_ozet": 347,
+      "karsilastirma": 255,
+      "senaryo_analiz": 191,
+      "sure_sayi_kosul": 510,
+      "surec_adim": 386,
+      "tanim_aciklama": 427
+    },
+    "split": {
+      "validation": 149,
+      "train": 2933,
+      "test": 196
+    },
+    "coklu_kume_kaynak": 0,
+    "corpus_uyumsuz": 0,
+    "tekrar_id": 0,
+    "baglam_eklendi": 1461,
+    "bayrak": {
+      "baglam_bagimli": 1461,
+      "meta_talimat": 116,
+      "yalin_sayi_cevap": 375,
+      "cok_kisa_cevap": 91
+    }
+  },
+  "kalite_corpus": {
+    "orneklenen": 150,
+    "doldurulmus": 150,
+    "kontroller": {
+      "okunabilir": [
+        150,
+        150
+      ],
+      "domain": [
+        140,
+        150
+      ],
+      "header_temiz": [
+        140,
+        150
+      ],
+      "metadata": [
+        123,
+        150
+      ]
+    },
+    "hepsi_e": 114,
+    "gruplar": {
+      "aym": {
+        "okunabilir": [
+          10,
+          10
+        ],
+        "domain": [
+          7,
+          10
+        ],
+        "header_temiz": [
+          10,
+          10
+        ],
+        "metadata": [
+          10,
+          10
+        ],
+        "_n": 10
+      },
+      "higm": {
+        "okunabilir": [
+          8,
+          8
+        ],
+        "domain": [
+          8,
+          8
+        ],
+        "header_temiz": [
+          0,
+          8
+        ],
+        "metadata": [
+          0,
+          8
+        ],
+        "_n": 8
+      },
+      "mevzuat": {
+        "okunabilir": [
+          11,
+          11
+        ],
+        "domain": [
+          11,
+          11
+        ],
+        "header_temiz": [
+          11,
+          11
+        ],
+        "metadata": [
+          0,
+          11
+        ],
+        "_n": 11
+      },
+      "tbmm": {
+        "okunabilir": [
+          6,
+          6
+        ],
+        "domain": [
+          4,
+          6
+        ],
+        "header_temiz": [
+          5,
+          6
+        ],
+        "metadata": [
+          0,
+          6
+        ],
+        "_n": 6
+      },
+      "yargitay_hf": {
+        "okunabilir": [
+          115,
+          115
+        ],
+        "domain": [
+          110,
+          115
+        ],
+        "header_temiz": [
+          114,
+          115
+        ],
+        "metadata": [
+          113,
+          115
+        ],
+        "_n": 115
+      }
+    },
+    "hata_turu": {
+      "alan_disi": 10,
+      "bos_sablon_alani": 8,
+      "yil_eksik": 25,
+      "subtopic_hatali": 3,
+      "metin_sonu_artifact": 2,
+      "kapak_yazisi": 1,
+      "ocr_bosluk": 1,
+      "url_eksik": 6,
+      "ocr_hafif": 5,
+      "tarih_uyumsuz": 1,
+      "anonim_maske": 1,
+      "maske_tarih_madde": 4,
+      "yil_uyumsuz": 1
+    },
+    "incelenmemis": 0,
+    "incelenmemis_grup": {}
+  },
+  "kalite_instruction": {
+    "orneklenen": 180,
+    "doldurulmus": 180,
+    "kontroller": {
+      "talimat_anlasilir": [
+        173,
+        180
+      ],
+      "cevap_karsiliyor": [
+        163,
+        180
+      ],
+      "kaynakla_tutarli": [
+        126,
+        157
+      ],
+      "tur_dogru": [
+        171,
+        180
+      ],
+      "dil_uygun": [
+        169,
+        180
+      ]
+    },
+    "hepsi_e": 133,
+    "gruplar": {
+      "durum_hak_cozum": {
+        "talimat_anlasilir": [
+          24,
+          26
+        ],
+        "cevap_karsiliyor": [
+          21,
+          26
+        ],
+        "kaynakla_tutarli": [
+          20,
+          26
+        ],
+        "tur_dogru": [
+          26,
+          26
+        ],
+        "dil_uygun": [
+          19,
+          26
+        ],
+        "_n": 26
+      },
+      "kapsam_disi": {
+        "talimat_anlasilir": [
+          23,
+          23
+        ],
+        "cevap_karsiliyor": [
+          23,
+          23
+        ],
+        "kaynakla_tutarli": [
+          0,
+          0
+        ],
+        "tur_dogru": [
+          23,
+          23
+        ],
+        "dil_uygun": [
+          23,
+          23
+        ],
+        "_n": 23
+      },
+      "karar_ozet": {
+        "talimat_anlasilir": [
+          18,
+          18
+        ],
+        "cevap_karsiliyor": [
+          17,
+          18
+        ],
+        "kaynakla_tutarli": [
+          18,
+          18
+        ],
+        "tur_dogru": [
+          17,
+          18
+        ],
+        "dil_uygun": [
+          17,
+          18
+        ],
+        "_n": 18
+      },
+      "karsilastirma": {
+        "talimat_anlasilir": [
+          13,
+          13
+        ],
+        "cevap_karsiliyor": [
+          13,
+          13
+        ],
+        "kaynakla_tutarli": [
+          11,
+          13
+        ],
+        "tur_dogru": [
+          13,
+          13
+        ],
+        "dil_uygun": [
+          12,
+          13
+        ],
+        "_n": 13
+      },
+      "senaryo_analiz": {
+        "talimat_anlasilir": [
+          14,
+          18
+        ],
+        "cevap_karsiliyor": [
+          14,
+          18
+        ],
+        "kaynakla_tutarli": [
+          14,
+          18
+        ],
+        "tur_dogru": [
+          18,
+          18
+        ],
+        "dil_uygun": [
+          17,
+          18
+        ],
+        "_n": 18
+      },
+      "sure_sayi_kosul": {
+        "talimat_anlasilir": [
+          42,
+          43
+        ],
+        "cevap_karsiliyor": [
+          43,
+          43
+        ],
+        "kaynakla_tutarli": [
+          43,
+          43
+        ],
+        "tur_dogru": [
+          43,
+          43
+        ],
+        "dil_uygun": [
+          42,
+          43
+        ],
+        "_n": 43
+      },
+      "surec_adim": {
+        "talimat_anlasilir": [
+          17,
+          17
+        ],
+        "cevap_karsiliyor": [
+          16,
+          17
+        ],
+        "kaynakla_tutarli": [
+          10,
+          17
+        ],
+        "tur_dogru": [
+          17,
+          17
+        ],
+        "dil_uygun": [
+          17,
+          17
+        ],
+        "_n": 17
+      },
+      "tanim_aciklama": {
+        "talimat_anlasilir": [
+          22,
+          22
+        ],
+        "cevap_karsiliyor": [
+          16,
+          22
+        ],
+        "kaynakla_tutarli": [
+          10,
+          22
+        ],
+        "tur_dogru": [
+          14,
+          22
+        ],
+        "dil_uygun": [
+          22,
+          22
+        ],
+        "_n": 22
+      }
+    },
+    "hata_turu": {
+      "bozuk_dil": 11,
+      "belirsiz_talimat": 7,
+      "talimati_karsilamiyor": 17,
+      "kaynakla_celisiyor": 31,
+      "yanlis_tur": 9
+    },
+    "incelenmemis": 0,
+    "incelenmemis_grup": {}
+  },
+  "uyarilar": []
+}

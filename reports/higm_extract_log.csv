@@ -1,0 +1,9 @@
+doc_id,pdf_path,txt_path,page_count,kept_pages,char_count,status
+higm_hakem_heyeti_isim_hatasi,C:\Users\ENES\Desktop\bitirme\data\raw\higm\higm_hakem_heyeti_isim_hatasi.pdf,C:\Users\ENES\Desktop\bitirme\data\extracted\higm\higm_hakem_heyeti_isim_hatasi.txt,3,3,9711,ok
+higm_hakem_heyeti_teblig_tarihi,C:\Users\ENES\Desktop\bitirme\data\raw\higm\higm_hakem_heyeti_teblig_tarihi.pdf,C:\Users\ENES\Desktop\bitirme\data\extracted\higm\higm_hakem_heyeti_teblig_tarihi.txt,3,3,8175,ok
+higm_bsmv_haksiz_sart_degil,C:\Users\ENES\Desktop\bitirme\data\raw\higm\higm_bsmv_haksiz_sart_degil.pdf,C:\Users\ENES\Desktop\bitirme\data\extracted\higm\higm_bsmv_haksiz_sart_degil.txt,2,2,5823,ok
+higm_derdestlik_icra_hakem_heyeti,C:\Users\ENES\Desktop\bitirme\data\raw\higm\higm_derdestlik_icra_hakem_heyeti.pdf,C:\Users\ENES\Desktop\bitirme\data\extracted\higm\higm_derdestlik_icra_hakem_heyeti.txt,3,3,11080,ok
+higm_organizasyon_ucreti_iade_edilemez,C:\Users\ENES\Desktop\bitirme\data\raw\higm\higm_organizasyon_ucreti_iade_edilemez.pdf,C:\Users\ENES\Desktop\bitirme\data\extracted\higm\higm_organizasyon_ucreti_iade_edilemez.txt,4,4,11574,ok
+higm_saglayici_bayi_musterek_sorumluluk,C:\Users\ENES\Desktop\bitirme\data\raw\higm\higm_saglayici_bayi_musterek_sorumluluk.pdf,C:\Users\ENES\Desktop\bitirme\data\extracted\higm\higm_saglayici_bayi_musterek_sorumluluk.txt,2,2,6495,ok
+higm_kesin_sure_ihtarat_usulsuz,C:\Users\ENES\Desktop\bitirme\data\raw\higm\higm_kesin_sure_ihtarat_usulsuz.pdf,C:\Users\ENES\Desktop\bitirme\data\extracted\higm\higm_kesin_sure_ihtarat_usulsuz.txt,3,3,8656,ok
+higm_organizasyon_ucreti_haksiz_sart_degil,C:\Users\ENES\Desktop\bitirme\data\raw\higm\higm_organizasyon_ucreti_haksiz_sart_degil.pdf,C:\Users\ENES\Desktop\bitirme\data\extracted\higm\higm_organizasyon_ucreti_haksiz_sart_degil.txt,4,4,12258,ok

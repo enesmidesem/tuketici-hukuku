@@ -1,0 +1,13 @@
+﻿kume,taranan_kayit,tur,bulgu
+corpus:test,141,-,0
+corpus:train,2534,telefon,5
+corpus:train,2534,email,4
+corpus:validation,141,-,0
+instruction:raw_durum_hak_cozum,973,-,0
+instruction:raw_kapsam_disi,200,-,0
+instruction:raw_karar_ozet,350,-,0
+instruction:raw_karsilastirma,306,-,0
+instruction:raw_senaryo_analiz,198,-,0
+instruction:raw_sure_sayi_kosul,517,-,0
+instruction:raw_surec_adim,400,-,0
+instruction:raw_tanim_aciklama,532,-,0

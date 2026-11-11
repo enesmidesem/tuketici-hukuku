@@ -1,0 +1,4 @@
+set,kayit,kelime,token
+train,2521,2108235,5908628
+validation,141,123486,346425
+test,141,130709,365151

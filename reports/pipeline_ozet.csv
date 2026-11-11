@@ -1,0 +1,25 @@
+asama,deger
+Ham: Yargıtay taranan karar,9820145
+Ham: Yargıtay alan-filtresi sonrası tutulan,3105
+Extraction: Mevzuat başarılı/toplam,33/33
+Extraction: TBMM başarılı/toplam,6/6
+Extraction: AYM başarılı/toplam,12/12
+Extraction: HİGM başarılı/toplam,8/8
+Extraction: Yargıtay ok,3105
+Filtering: Mevzuat tutulan/toplam,33/33
+Filtering: TBMM tutulan/toplam,6/6
+Filtering: AYM tutulan/toplam,12/12
+Filtering: HİGM tutulan/toplam,8/8
+Filtering: Yargıtay tutulan,3042
+Dedup: başlangıç,3042
+Dedup: tam kopya elenen,60
+Dedup: yakın kopya elenen,238
+Dedup: final,2744
+Split: train (Mevz/TBMM/AYM/HIGM/Yarg),2521 (31/4/10/6/2470)
+Split: validation (Mevz/TBMM/AYM/HIGM/Yarg),141 (1/1/1/1/137)
+Split: test (Mevz/TBMM/AYM/HIGM/Yarg),141 (1/1/1/1/137)
+Chunk: bölünen doküman sayısı,6
+Final: train,2534
+Final: validation,141
+Final: test,141
+Final: toplam,2816

@@ -1,0 +1,31 @@
+﻿no,elenen_id,tutulan_id,jaccard,gercekten_ayni_mi (E/H),not
+1,yargitay:88256800,yargitay:88257900,0.831,E,
+2,yargitay:292720700,yargitay:292708700,0.832,E,
+3,yargitay:176808600,yargitay:176455000,0.833,E,
+4,yargitay:179951900,yargitay:179972500,0.833,E,
+5,yargitay:239909100,yargitay:239890800,0.834,E,
+6,yargitay:328512100,yargitay:328998900,0.914,E,"Seri dava: aynı gerekçe metni, yalnız esas/karar numaraları farklı"
+7,yargitay:294045200,yargitay:294247200,0.849,E,"Aynı elektrik kayıp-kaçak bedeli seri davası; dilekçe özeti farklı yazılmış, gerekçe aynı"
+8,yargitay:207328400,yargitay:207331900,0.837,E,
+9,yargitay:328539600,yargitay:328998900,0.922,E,"Seri dava: aynı gerekçe metni, yalnız esas/karar numaraları farklı"
+10,yargitay:142556400,yargitay:140975300,0.862,E,"Aynı mahkemenin seri kararı; tarih ve dosya numarası farklı, gerekçe aynı"
+11,yargitay:291538900,yargitay:292275600,0.858,E,Aynı hakem heyeti iptali seri davası; usul cümlesi ve tırnak farkı
+12,yargitay:103207400,yargitay:103232900,0.857,E,"Aynı mahkemeden aynı gün seri karar; dava adı (tazminat/alacak) farklı, gerekçe aynı"
+13,yargitay:294250900,yargitay:294247200,0.849,E,"Aynı elektrik kayıp-kaçak bedeli seri davası; dilekçe özeti farklı yazılmış, gerekçe aynı"
+14,yargitay:146712200,yargitay:207194700,0.921,E,"Aynı elektrik bedeli seri davası; ilk derece mahkemesi ve kalem adları farklı, gerekçe aynı"
+15,yargitay:753737200,yargitay:753495800,0.849,E,"Aynı TOKİ konut projesi seri davası; blok, bedel ve tarih farklı, gerekçe aynı"
+16,yargitay:328531800,yargitay:328998900,0.916,E,"Seri dava: aynı gerekçe metni, yalnız esas/karar numaraları farklı"
+17,yargitay:97922500,yargitay:97915200,0.976,E,Aynı gün aynı mahkemeden seri karar; yalnız dosya numarası farklı
+18,yargitay:328998200,yargitay:328998900,0.9,E,"Seri dava: aynı gerekçe metni, yalnız esas/karar numaraları farklı"
+19,yargitay:103308700,yargitay:103310000,0.845,E,
+20,yargitay:102916900,yargitay:102915700,0.909,E,"Seri dava; dosya numarası ve yazım farkı, gerekçe aynı"
+21,yargitay:753776800,yargitay:753495800,0.882,E,"Aynı TOKİ konut projesi seri davası; blok farklı, gerekçe aynı"
+22,yargitay:142544100,yargitay:140975300,0.838,E,
+23,yargitay:224999800,yargitay:239930000,0.837,E,
+24,yargitay:291532600,yargitay:292275600,0.847,E,
+25,yargitay:294046600,yargitay:294247200,0.854,E,"Aynı elektrik kayıp-kaçak bedeli seri davası; talep kalemleri biraz farklı, gerekçe aynı"
+26,yargitay:273738300,yargitay:239930000,0.858,E,"Aynı kat karşılığı inşaat seri davası (No 23 ile aynı tutulan karar); dava adı farklı, gerekçe aynı"
+27,yargitay:769623500,yargitay:769642000,0.891,E,"Aynı itiraz davası; dava adı ve yazım farkı, gerekçe aynı"
+28,yargitay:328995500,yargitay:328998900,0.91,E,"Seri dava: aynı gerekçe metni, yalnız esas/karar numaraları farklı"
+29,yargitay:97923000,yargitay:97915200,0.976,E,Aynı gün aynı mahkemeden seri karar; yalnız dosya numarası farklı
+30,yargitay:328996000,yargitay:328998900,0.902,E,"Seri dava: aynı gerekçe metni, yalnız esas/karar numaraları farklı"

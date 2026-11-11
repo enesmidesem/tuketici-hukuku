@@ -1,0 +1,124 @@
+paths:
+  raw: data/raw
+  extracted: data/extracted
+  cleaned: data/cleaned
+  final: data/final
+  reports: reports
+
+# ---------------------------------------------------------------- mevzuat
+mevzuat:
+  base_url: https://www.mevzuat.gov.tr/mevzuatmetin
+  page_url: https://www.mevzuat.gov.tr/mevzuat?MevzuatNo={no}&MevzuatTur={tur}&MevzuatTertip={tertip}
+  delay_seconds: 2
+  timeout_seconds: 60
+  documents:
+    - {id: kanun_6502,               title: "6502 sayılı Tüketicinin Korunması Hakkında Kanun", kind: kanun,       tur: 1, tertip: 5, mevzuat_no: 6502}
+    - {id: yon_mesafeli_sozlesmeler, title: "Mesafeli Sözleşmeler Yönetmeliği",                 kind: yonetmelik,  tur: 7, tertip: 5, mevzuat_no: 20237}
+    - {id: yon_is_yeri_disinda,      title: "İş Yeri Dışında Kurulan Sözleşmeler Yönetmeliği",  kind: yonetmelik,  tur: 7, tertip: 5, mevzuat_no: 20444}
+    - {id: yon_abonelik,             title: "Abonelik Sözleşmeleri Yönetmeliği",                kind: yonetmelik,  tur: 7, tertip: 5, mevzuat_no: 20480}
+    - {id: yon_garanti_belgesi,      title: "Garanti Belgesi Yönetmeliği",                      kind: yonetmelik,  tur: 7, tertip: 5, mevzuat_no: 19782}
+    - {id: yon_satis_sonrasi,        title: "Satış Sonrası Hizmetler Yönetmeliği",              kind: yonetmelik,  tur: 7, tertip: 5, mevzuat_no: 19783}
+    - {id: yon_taksitle_satis,       title: "Taksitle Satış Sözleşmeleri Hakkında Yönetmelik",  kind: yonetmelik,  tur: 7, tertip: 5, mevzuat_no: 20447}
+    - {id: yon_haksiz_sartlar,       title: "Tüketici Sözleşmelerindeki Haksız Şartlar Hakkında Yönetmelik", kind: yonetmelik, tur: 7, tertip: 5, mevzuat_no: 19798}
+    - {id: yon_hakem_heyetleri,      title: "Tüketici Hakem Heyetleri Yönetmeliği",             kind: yonetmelik,  tur: 7, tertip: 5, mevzuat_no: 39730}
+    - {id: teb_hakem_parasal_sinir,  title: "Tüketici Hakem Heyetleri parasal sınırlarının artırılmasına ilişkin Tebliğ", kind: teblig, tur: 9, tertip: 5, mevzuat_no: 42798}
+    - {id: yon_fiyat_etiketi,        title: "Fiyat Etiketi Yönetmeliği",                        kind: yonetmelik,  tur: 7, tertip: 5, mevzuat_no: 19819}
+    - {id: yon_ticari_reklam,        title: "Ticari Reklam ve Haksız Ticari Uygulamalar Yönetmeliği", kind: yonetmelik, tur: 7, tertip: 5, mevzuat_no: 20435}
+    - {id: yon_paket_tur,            title: "Paket Tur Sözleşmeleri Yönetmeliği",               kind: yonetmelik,  tur: 7, tertip: 5, mevzuat_no: 20446}
+    - {id: yon_devre_tatil,          title: "Devre Tatil ve Uzun Süreli Tatil Hizmeti Sözleşmeleri Yönetmeliği", kind: yonetmelik, tur: 7, tertip: 5, mevzuat_no: 20442}
+    - {id: yon_on_odemeli_konut,     title: "Ön Ödemeli Konut Satışları Hakkında Yönetmelik",   kind: yonetmelik,  tur: 7, tertip: 5, mevzuat_no: 20238}
+    - {id: yon_konut_finansmani,     title: "Konut Finansmanı Sözleşmeleri Yönetmeliği",        kind: yonetmelik,  tur: 7, tertip: 5, mevzuat_no: 20793}
+    - {id: yon_tuketici_kredisi,     title: "Tüketici Kredisi Sözleşmeleri Yönetmeliği",        kind: yonetmelik,  tur: 7, tertip: 5, mevzuat_no: 20767}
+    - {id: yon_yenilenmis_urun,      title: "Yenilenmiş Ürünlerin Satışı Hakkında Yönetmelik",  kind: yonetmelik,  tur: 7, tertip: 5, mevzuat_no: 34788}
+    - {id: yon_tanitma_kullanma,     title: "Tanıtma ve Kullanma Kılavuzu Yönetmeliği",         kind: yonetmelik,  tur: 7, tertip: 5, mevzuat_no: 19784}
+    - {id: yon_finansal_mesafeli,    title: "Finansal Hizmetlere İlişkin Mesafeli Sözleşmeler Yönetmeliği", kind: yonetmelik, tur: 7, tertip: 5, mevzuat_no: 20495}
+    - id: kilavuz_fiyat_indirim
+      title: "Fiyat Bilgisi İçeren Reklamlar ile İndirimli Satış Reklamları ve Ticari Uygulamaları Hakkında Kılavuz"
+      kind: kilavuz
+      ext: pdf
+      url: "https://tuketici.ticaret.gov.tr/data/5e81a4b913b876a1b04c7a92/F%C4%B0YAT%20B%C4%B0LG%C4%B0S%C4%B0%20%C4%B0%C3%87EREN%20REKLAMLAR%20%C4%B0LE%20%C4%B0ND%C4%B0R%C4%B0ML%C4%B0%20SATI%C5%9E%20REKLAMLARI%20VE%20T%C4%B0CAR%C4%B0%20UYGULAMALARI%20HAKKINDA%20KILAVUZ16012024%20(1).pdf"
+    - {id: yon_promosyon_uygulamalari, title: "Süreli Yayın Kuruluşlarınca Düzenlenen Promosyon Uygulamalarına İlişkin Yönetmelik", kind: yonetmelik, tur: 7, tertip: 5, mevzuat_no: 19800}
+    - {id: teb_finansal_tuketici_ucretleri, title: "Finansal Tüketicilerden Alınacak Ücretlere İlişkin Usul ve Esaslar Hakkında Tebliğ", kind: teblig, tur: 9, tertip: 5, mevzuat_no: 34343}
+    - {id: kanun_7223_urun_guvenligi, title: "7223 sayılı Ürün Güvenliği ve Teknik Düzenlemeler Kanunu", kind: kanun, tur: 1, tertip: 5, mevzuat_no: 7223}
+    - {id: yon_piyasa_gozetimi_denetimi, title: "Ticaret Bakanlığı Piyasa Gözetimi ve Denetimi Yönetmeliği", kind: yonetmelik, tur: 7, tertip: 5, mevzuat_no: 39359}
+    - {id: yon_tekstil_etiketleme, title: "Tekstil Elyaf İsimleri ve Etiketleme Yönetmeliği", kind: yonetmelik, tur: 7, tertip: 5, mevzuat_no: 20707}
+    - {id: yon_ayakkabi_etiketleme, title: "Ayakkabı Malzemeleri Etiketleme Yönetmeliği", kind: yonetmelik, tur: 7, tertip: 5, mevzuat_no: 20709}
+    - {id: yon_oyuncak_guvenligi, title: "Oyuncak Güvenliği Yönetmeliği", kind: yonetmelik, tur: 7, tertip: 5, mevzuat_no: 22907}
+    - {id: yon_deterjanlar, title: "Deterjanlar Hakkında Yönetmelik", kind: yonetmelik, tur: 7, tertip: 5, mevzuat_no: 24348}
+    - {id: yon_cerceve_piyasa_gozetimi, title: "Ürünlerin Piyasa Gözetimi ve Denetimine Dair Çerçeve Yönetmelik", kind: yonetmelik, tur: 21, tertip: 5, mevzuat_no: 4269}
+    - {id: yon_genel_urun_guvenligi, title: "Genel Ürün Güvenliği Yönetmeliği", kind: yonetmelik, tur: 7, tertip: 5, mevzuat_no: 38396}
+    - {id: teb_uygunluk_denetimi, title: "Bazı Tüketici Ürünlerinde Uygunluk Denetimi Tebliği", kind: teblig, tur: 9, tertip: 5, mevzuat_no: 21523}
+    - id: kilavuz_sosyal_medya_etkileyici
+      title: "Sosyal Medya Etkileyicileri Tarafından Yapılan Ticari Reklam ve Haksız Ticari Uygulamalar Hakkında Kılavuz"
+      kind: kilavuz
+      ext: pdf
+      url: "https://tuketici.ticaret.gov.tr/data/5e81a4b913b876a1b04c7a92/Sosyal%20Medya%20Etkileyicileri%20Taraf%C4%B1ndan%20Yap%C4%B1lan%20Ticari%20Reklam%20ve%20Haks%C4%B1z%20Ticari%20Uygulamalar%20Hakk%C4%B1nda%20K%C4%B1lavuz.docx"
+
+# ---------------------------------------------------------------- Yargıtay taraması
+yargitay:
+  dataset: mrfg/turkish-court-decisions
+  subset: yargitay
+  output: data/raw/yargitay/yargitay_tuketici_raw.jsonl
+  checkpoint: data/raw/yargitay/scan_checkpoint.json
+  stats: reports/yargitay_scan_stats.json
+  min_year: 2003
+  cutoff_year: 2014
+  limit_new: 3000
+  limit_old: 60
+  min_body_chars: 1500
+  checkpoint_every: 50000
+  regex:
+    law: '\b6502\b|\b4077\b'
+    topic: 'ayıp|cayma|garanti|mesafeli|abonelik|taksitli|hakem\s+heyeti|bedel\s+iade|onarım|misli\s+ile\s+değiş|sözleşmeden\s+dön|ön\s+ödemeli|kapıdan|haksız\s+şart|tatil|paket\s+tur|devre\s*mülk'
+    procedural: 'karar\s+düzeltme|yargı\s+yeri|parasal\s+sınır|miktar\s+itibariyle\s+kesin|temyiz\s+dilekçesinin\s+reddine|görevsizlik\s+kararı|süre\s+yönünden\s+reddine'
+    credit_card_amnesty: 'geçici\s+4\.\s*madde'
+
+# ---------------------------------------------------------------- AYM
+aym:
+  base_url: https://normkararlarbilgibankasi.anayasa.gov.tr/Dosyalar/Kararlar/KararPDF
+  documents:
+    - {id: aym_2026_42,  esas_no: "2024/187", karar_no: "2026/42",  karar_tarihi: "12/2/2026"}
+    - {id: aym_2026_50,  esas_no: "2024/146", karar_no: "2026/50",  karar_tarihi: "26/2/2026"}
+    - {id: aym_2026_35,  esas_no: "2024/229", karar_no: "2026/35",  karar_tarihi: "12/2/2026"}
+    - {id: aym_2024_133, esas_no: "2024/137", karar_no: "2024/133", karar_tarihi: "23/7/2024"}
+    - {id: aym_2023_181, esas_no: "2020/73",  karar_no: "2023/181", karar_tarihi: "26/10/2023"}
+    - {id: aym_2023_152, esas_no: "2022/70",  karar_no: "2023/152", karar_tarihi: "13/9/2023"}
+    - {id: aym_2020_54,  esas_no: "2020/60",  karar_no: "2020/54",  karar_tarihi: "1/10/2020"}
+    - {id: aym_2018_67,  esas_no: "2018/40",  karar_no: "2018/67",  karar_tarihi: "31/5/2018"}
+    - {id: aym_2017_93,  esas_no: "2017/23",  karar_no: "2017/93",  karar_tarihi: "12/4/2017"}
+    - {id: aym_2017_156, esas_no: "2016/162", karar_no: "2017/156", karar_tarihi: "15/11/2017"}
+    - {id: aym_2016_161, esas_no: "2015/73",  karar_no: "2016/161", karar_tarihi: "12/10/2016"}
+    - {id: aym_2019_83,  esas_no: "2019/99",  karar_no: "2019/83",  karar_tarihi: "14/11/2019"}
+
+# ---------------------------------------------------------------- HİGM (Adalet Bakanlığı, kanun yararına bozma)
+higm:
+  documents:
+    - {id: higm_hakem_heyeti_isim_hatasi, title: "Karar tutanağında başvuranın adının yanlış yazılması", url: "https://higm.adalet.gov.tr/Resimler/SayfaDokuman/20260724205804229T%C3%BCketici%20Hakem%20Heyeti%20Karar%20Tutana%C4%9F%C4%B1nda%20Ba%C5%9Fvuran%C4%B1n%20Ad%C4%B1n%C4%B1n%20Yanl%C4%B1%C5%9F%20Yaz%C4%B1lmas%C4%B1n%C4%B1n%20Hakem%20Heyetinden%20Kaynaklanan%20ve%20Resen%20veya%20Talep%20%C3%9Czerine%20D%C3%BCzeltilebilir%20Bir%20Yanl%C4%B1%C5%9Fl%C4%B1k%20Oldu%C4%9Fu%20Dikkate%20Al%C4%B1nmal%C4%B1.pdf"}
+    - {id: higm_hakem_heyeti_teblig_tarihi, title: "Hakem heyeti kararının tebliğ tarihinin ihtilaflı olması", url: "https://higm.adalet.gov.tr/Resimler/SayfaDokuman/20260724205819771T%C3%BCketici%20Hakem%20Heyeti%20Karar%C4%B1n%C4%B1n%20Davac%C4%B1%20Yana%20Tebli%C4%9F%20Tarihinin%20%C4%B0htilafl%C4%B1%20Oldu%C4%9Fu%20Dikkate%20Al%C4%B1narak%20Tebli%C4%9F%20Tarihinin%20Ara%C5%9Ft%C4%B1r%C4%B1lmas%C4%B1n%C4%B1n%20Gerekti%C4%9Fi.pdf"}
+    - {id: higm_bsmv_haksiz_sart_degil, title: "BSMV'nin tüketiciye yansıtılmasının haksız şart olmaması", url: "https://higm.adalet.gov.tr/Resimler/SayfaDokuman/20260816202515325Taraflar%20Aras%C4%B1nda%20Yap%C4%B1lacak%20S%C3%B6zle%C5%9Fmeyle%20BSMV%E2%80%99nin%20T%C3%BCketiciye%20Yans%C4%B1t%C4%B1lmas%C4%B1n%C4%B1n%20M%C3%BCmk%C3%BCn%20Oldu%C4%9Fu%20Ve%20S%C3%B6zle%C5%9Fmelerdeki%20D%C3%BCzenlemelerin%20Haks%C4%B1z%20%C5%9Eart%20Niteli%C4%9Finde%20Olmad%C4%B1%C4%9F%C4%B1.pdf"}
+    - {id: higm_derdestlik_icra_hakem_heyeti, title: "İcra takibi ile hakem heyeti başvurusunun derdestlik oluşturmaması", url: "https://higm.adalet.gov.tr/Resimler/SayfaDokuman/20260816202104901Davac%C4%B1n%C4%B1n%20Hem%20%C4%B0cra%20ve%20%C4%B0flas%20Kanunundaki%20Haklar%C4%B1n%C4%B1%20Kullanabilece%C4%9Fi%20Hem%20De%20Hakem%20Heyetlerine%20Ba%C5%9Fvuru%20Yapabilece%C4%9Fi%20Her%20%C4%B0ki%20Yasal%20%C4%B0mk%C3%A2n%C4%B1n%20Birbirine%20Derdestlik%20Olu%C5%9Fturmayaca%C4%9F%C4%B1.pdf"}
+    - {id: higm_organizasyon_ucreti_iade_edilemez, title: "6361 sayılı Kanun'a göre organizasyon ücreti iadesine karar verilemeyeceği", url: "https://higm.adalet.gov.tr/Resimler/SayfaDokuman/20260724205124500%C4%B0mza%20ve%20Fesih%20Tarihinde%20Y%C3%BCr%C3%BCrl%C3%BCkte%20Bulunan%206361%20Say%C4%B1l%C4%B1%20Kanunun%2039A-4%20Maddesi%20Gere%C4%9Fince%20Organizasyon%20%C3%9Ccretinin%20%C4%B0adesine%20Karar%20Verilemeyece%C4%9Fi.pdf"}
+    - {id: higm_saglayici_bayi_musterek_sorumluluk, title: "Sağlayıcı ve bayinin ayıplı hizmetten müteselsil sorumluluğu", url: "https://higm.adalet.gov.tr/Resimler/SayfaDokuman/20260816202351088Sa%C4%9Flay%C4%B1c%C4%B1%20Olan%20Davac%C4%B1%20ve%20Bayinin%206502%20Say%C4%B1l%C4%B1%20Kanunun%2015.%20Maddesi%20Gere%C4%9Fince_%20Ay%C4%B1pl%C4%B1%20Hizmetten%20Dolay%C4%B1%20M%C3%BCteselsil%20Sorumlu%20Oldu%C4%9Fu.pdf"}
+    - {id: higm_kesin_sure_ihtarat_usulsuz, title: "Usulüne uygun olmayan kesin süre ihtaratının sonuç doğurmaması", url: "https://higm.adalet.gov.tr/Resimler/SayfaDokuman/20260816202155885Kesin%20S%C3%BCreye%20%C4%B0li%C5%9Fkin%20%C4%B0htarat%C4%B1n%20Usul%C3%BCne%20Uygun%20Olmamas%C4%B1%20Nedeniyle%20Kesin%20S%C3%BCreye%20Ba%C4%9Flanan%20Sonu%C3%A7lar%C4%B1n%20Meydana%20Gelmeyece%C4%9Fi.pdf"}
+    - {id: higm_organizasyon_ucreti_haksiz_sart_degil, title: "Organizasyon ücreti dışı tutarın 6 ay içinde iadesinin haksız şart olmaması", url: "https://higm.adalet.gov.tr/Resimler/SayfaDokuman/20260816202333369Organizasyon%20%C3%9Ccreti%20Bedeli%20D%C4%B1%C5%9F%C4%B1nda%20Kalan%20Tutar%C4%B1n%20Yaz%C4%B1l%C4%B1%20Feshin%20Ula%C5%9Ft%C4%B1%C4%9F%C4%B1%20Tarihten%20%C4%B0tibaren%206%20Ay%20%C4%B0%C3%A7erisinde%20%C4%B0ade%20Edilece%C4%9Fi%20D%C3%BCzenlemesinin%20Haks%C4%B1z%20%C5%9Eart%20Olmad%C4%B1%C4%9F%C4%B1.pdf"}
+
+# ---------------------------------------------------------------- TBMM (kanun teklifi + gerekçe)
+# skip_first_pages: imza/kapak sayfaları; GENEL GEREKÇE başlığının hemen öncesi.
+# 02_extract.py bu değeri PDF'teki gerçek "GENEL GEREKÇE" sayfasıyla karşılaştırıp uyuşmazsa uyarır.
+tbmm:
+  documents:
+    - {id: tbmm_kanun_6502_orijinal, title: "6502 sayılı Kanun'un 2013 tarihli tasarısı ve madde gerekçeleri", skip_first_pages: 4}
+    - {id: tbmm_kanun_7392, title: "7392 sayılı Kanun teklifi ve gerekçesi", skip_first_pages: 5}
+    - {id: tbmm_kanun_7499, title: "7499 sayılı Kanun teklifi ve gerekçesi", skip_first_pages: 13}
+    - {id: tbmm_kanun_7511, title: "7511 sayılı Kanun teklifi ve gerekçesi", skip_first_pages: 9}
+    - {id: tbmm_kanun_7529, title: "7529 sayılı Kanun teklifi ve gerekçesi", skip_first_pages: 8}
+    - {id: tbmm_kanun_7587, title: "7587 sayılı Kanun teklifi ve gerekçesi", skip_first_pages: 8}
+
+# ---------------------------------------------------------------- reports/sources.csv için sabit alanlar
+sources:
+  - {name: mevzuat_gov_tr,            url: "https://www.mevzuat.gov.tr",                                     type: PDF,   language: tr, license: "resmî mevzuat; lisans DOĞRULANDI (FSEK Md. 31)", notes: "6502 sayılı Kanun ve ikincil mevzuat; liste Ticaret Bakanlığı sayfasından alındı"}
+  - {name: ticaret_bakanligi_kilavuz, url: "https://tuketici.ticaret.gov.tr",                                type: PDF,   language: tr, license: "kamu yayını; lisans DOĞRULANDI (FSEK Md. 31)",   notes: "Bakanlık kılavuzları"}
+  - {name: yargitay_hf,               url: "https://huggingface.co/datasets/mrfg/turkish-court-decisions", type: JSONL, language: tr, license: "Açık Erişim; DOĞRULANDI", notes: "Yargıtay kararları; kişisel veriler dataset'te maskeli; 6502/4077 atıflı tüketici kararları filtrelendi"}
+  - {name: aym_norm_denetimi,         url: "https://normkararlarbilgibankasi.anayasa.gov.tr",              type: PDF,   language: tr, license: "mahkeme kararı; lisans DOĞRULANDI (FSEK Md. 31)", notes: "6502 sayılı Kanun'a ilişkin Anayasa Mahkemesi norm denetimi kararları"}
+  - {name: higm_adalet_gov_tr,        url: "https://higm.adalet.gov.tr",                                     type: PDF,   language: tr, license: "mahkeme kararı; lisans DOĞRULANDI (FSEK Md. 31)", notes: "Adalet Bakanlığı HİGM tarafından küratörlüğü yapılan, tüketici hakem heyeti konulu kanun yararına bozma kararları"}
+  - {name: tbmm,                      url: "https://www.tbmm.gov.tr",                                        type: PDF,   language: tr, license: "resmî yasama belgesi; lisans DOĞRULANDI (FSEK Md. 31)", notes: "6502 sayılı Kanun'un tasarısı ve sonraki değişiklik kanunlarının teklif metni/gerekçesi"}

@@ -1,0 +1,13 @@
+doc_id,pdf_path,txt_path,page_count,kept_pages,char_count,status
+aym_2026_42,C:\Users\ENES\Desktop\bitirme\data\raw\aym\aym_2026_42.pdf,C:\Users\ENES\Desktop\bitirme\data\extracted\aym\aym_2026_42.txt,14,14,50386,ok
+aym_2026_50,C:\Users\ENES\Desktop\bitirme\data\raw\aym\aym_2026_50.pdf,C:\Users\ENES\Desktop\bitirme\data\extracted\aym\aym_2026_50.txt,22,22,81714,ok
+aym_2026_35,C:\Users\ENES\Desktop\bitirme\data\raw\aym\aym_2026_35.pdf,C:\Users\ENES\Desktop\bitirme\data\extracted\aym\aym_2026_35.txt,25,25,81543,ok
+aym_2024_133,C:\Users\ENES\Desktop\bitirme\data\raw\aym\aym_2024_133.pdf,C:\Users\ENES\Desktop\bitirme\data\extracted\aym\aym_2024_133.txt,3,3,6698,ok
+aym_2023_181,C:\Users\ENES\Desktop\bitirme\data\raw\aym\aym_2023_181.pdf,C:\Users\ENES\Desktop\bitirme\data\extracted\aym\aym_2023_181.txt,14,14,47971,ok
+aym_2023_152,C:\Users\ENES\Desktop\bitirme\data\raw\aym\aym_2023_152.pdf,C:\Users\ENES\Desktop\bitirme\data\extracted\aym\aym_2023_152.txt,12,12,39924,ok
+aym_2020_54,C:\Users\ENES\Desktop\bitirme\data\raw\aym\aym_2020_54.pdf,C:\Users\ENES\Desktop\bitirme\data\extracted\aym\aym_2020_54.txt,54,54,178789,ok
+aym_2018_67,C:\Users\ENES\Desktop\bitirme\data\raw\aym\aym_2018_67.pdf,C:\Users\ENES\Desktop\bitirme\data\extracted\aym\aym_2018_67.txt,9,9,22401,ok
+aym_2017_93,C:\Users\ENES\Desktop\bitirme\data\raw\aym\aym_2017_93.pdf,C:\Users\ENES\Desktop\bitirme\data\extracted\aym\aym_2017_93.txt,6,6,14976,ok
+aym_2017_156,C:\Users\ENES\Desktop\bitirme\data\raw\aym\aym_2017_156.pdf,C:\Users\ENES\Desktop\bitirme\data\extracted\aym\aym_2017_156.txt,5,5,12382,ok
+aym_2016_161,C:\Users\ENES\Desktop\bitirme\data\raw\aym\aym_2016_161.pdf,C:\Users\ENES\Desktop\bitirme\data\extracted\aym\aym_2016_161.txt,21,21,57507,ok
+aym_2019_83,C:\Users\ENES\Desktop\bitirme\data\raw\aym\aym_2019_83.pdf,C:\Users\ENES\Desktop\bitirme\data\extracted\aym\aym_2019_83.txt,5,5,11983,ok

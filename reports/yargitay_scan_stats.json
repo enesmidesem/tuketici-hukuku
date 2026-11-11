@@ -1,0 +1,50 @@
+{
+  "tarih": "2026-10-19",
+  "tamamlandi": true,
+  "taranan": 9820145,
+  "tutulan": 3105,
+  "nedenler": {
+    "too_short": 4202572,
+    "no_consumer_law_in_body": 2870102,
+    "year_cap_reached": 2726062,
+    "procedural_decision": 15617,
+    "kept": 3105,
+    "no_consumer_topic": 2176,
+    "year_out_of_range": 453,
+    "credit_card_amnesty_template": 58
+  },
+  "yil_dagilimi": {
+    "2003": 2,
+    "2004": 1,
+    "2005": 4,
+    "2006": 60,
+    "2007": 60,
+    "2008": 60,
+    "2009": 60,
+    "2010": 60,
+    "2011": 60,
+    "2012": 60,
+    "2013": 60,
+    "2014": 509,
+    "2015": 642,
+    "2016": 370,
+    "2017": 103,
+    "2018": 102,
+    "2019": 69,
+    "2020": 50,
+    "2021": 91,
+    "2022": 92,
+    "2023": 227,
+    "2024": 190,
+    "2025": 160,
+    "2026": 13
+  },
+  "parametreler": {
+    "min_year": 2003,
+    "cutoff_year": 2014,
+    "limit_new": 3000,
+    "limit_old": 60,
+    "min_body_chars": 1500
+  },
+  "dataset": "mrfg/turkish-court-decisions"
+}

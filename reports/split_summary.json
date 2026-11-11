@@ -1,0 +1,39 @@
+{
+  "mevzuat": {
+    "toplam": 33,
+    "train": 31,
+    "validation": 1,
+    "test": 1,
+    "zorunlu_train_buyuk": []
+  },
+  "tbmm": {
+    "toplam": 6,
+    "train": 4,
+    "validation": 1,
+    "test": 1,
+    "zorunlu_train_buyuk": [
+      "tbmm:tbmm_kanun_6502_orijinal"
+    ]
+  },
+  "aym": {
+    "toplam": 12,
+    "train": 10,
+    "validation": 1,
+    "test": 1,
+    "zorunlu_train_buyuk": []
+  },
+  "higm": {
+    "toplam": 8,
+    "train": 6,
+    "validation": 1,
+    "test": 1,
+    "zorunlu_train_buyuk": []
+  },
+  "yargitay": {
+    "toplam": 2744,
+    "train": 2470,
+    "validation": 137,
+    "test": 137,
+    "zorunlu_train_buyuk": []
+  }
+}

@@ -1,0 +1,7 @@
+doc_id,pdf_path,txt_path,page_count,kept_pages,char_count,status
+tbmm_kanun_6502_orijinal,C:\Users\ENES\Desktop\bitirme\data\raw\tbmm\tbmm_kanun_6502_orijinal.pdf,C:\Users\ENES\Desktop\bitirme\data\extracted\tbmm\tbmm_kanun_6502_orijinal.txt,223,219,728272,ok_cached
+tbmm_kanun_7392,C:\Users\ENES\Desktop\bitirme\data\raw\tbmm\tbmm_kanun_7392.pdf,C:\Users\ENES\Desktop\bitirme\data\extracted\tbmm\tbmm_kanun_7392.txt,20,15,52241,ok_cached
+tbmm_kanun_7499,C:\Users\ENES\Desktop\bitirme\data\raw\tbmm\tbmm_kanun_7499.pdf,C:\Users\ENES\Desktop\bitirme\data\extracted\tbmm\tbmm_kanun_7499.txt,51,38,133923,ok_cached
+tbmm_kanun_7511,C:\Users\ENES\Desktop\bitirme\data\raw\tbmm\tbmm_kanun_7511.pdf,C:\Users\ENES\Desktop\bitirme\data\extracted\tbmm\tbmm_kanun_7511.txt,24,15,49992,ok_cached
+tbmm_kanun_7529,C:\Users\ENES\Desktop\bitirme\data\raw\tbmm\tbmm_kanun_7529.pdf,C:\Users\ENES\Desktop\bitirme\data\extracted\tbmm\tbmm_kanun_7529.txt,18,10,31397,ok_cached
+tbmm_kanun_7587,C:\Users\ENES\Desktop\bitirme\data\raw\tbmm\tbmm_kanun_7587.pdf,C:\Users\ENES\Desktop\bitirme\data\extracted\tbmm\tbmm_kanun_7587.txt,29,21,70349,ok_cached

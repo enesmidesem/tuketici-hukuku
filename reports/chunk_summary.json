@@ -1,0 +1,10 @@
+{
+  "bolunen_dokuman": 6,
+  "eklenen_chunk": 13,
+  "train_once": 2521,
+  "train_sonra": 2534,
+  "validation_once": 141,
+  "validation_sonra": 141,
+  "test_once": 141,
+  "test_sonra": 141
+}

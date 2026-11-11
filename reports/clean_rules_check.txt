@@ -1,0 +1,60 @@
+======================================================================
+A) 'Yargıtay' ile başlayan satırların silinmesi (mahkeme kuralı)
+======================================================================
+Kuralın sildiği satır: 708  (toplam 62,263 karakter, metnin %0.301'i)
+Bunlardan 80+ karakterlik, paragraf boyutlu olanlar: 84 (72 dokümanda)
+  [yargitay] (2222 kar.) Yargıtay (Kapatılan) 19. Hukuk Dairesinin 11.03.2019 tarih, 2017/5223 E. ve 2019/1532 K. sayılı kararıyla davacının davasını davalı ...'a yönelik açtıktan sonra mahkemece...
+  [yargitay] (1997 kar.) Yargıtay İçtihadı Birleştirme Genel Kurulunun 13.04.2018 tarihli ve 2016/2 E., 2018/4 K. sayılı kararında; "…Yargı, devletin temel fonksiyonlarından biridir ve kural olar...
+  [yargitay] (1990 kar.) Yargıtay İçtihadı Birleştirme Genel Kurulunun 13.04.2018 tarihli ve 2016/2 E., 2018/4 K. sayılı kararında “…Yargı, devletin temel fonksiyonlarından biridir ve kural olara...
+  [yargitay] (1289 kar.) Yargıtay Hukuk Genel Kurulu'nun 07/06/2022 tarih 2019/(19) 11-255 Esas-2022/847 Karar sayılı ilamı ile davanın davalı bankadan alınan kredi kartından kaynaklanan alacak i...
+  [yargitay] (1235 kar.) Yargıtay Hukuk Genel Kurulu'nun 21.05.2014 günlü ve 2013/7-2454 Esas 2014/679 Karar Sayılı ilamıyla; 4628 sayılı ... Piyasası Kanunu’nun 4. maddesi ile ... Piyasası Düzen...
+  [yargitay] (1165 kar.) Yargıtay (Kapatılan) 17. Hukuk Dairesinin 30.04.2019 tarihli, 2016/11872 Esas ve 2019/5346 Karar sayılı ilamıyla; "...Mahkemece Adli Tıp Kurumu Trafik İhtisas Dairesi'nde...
+  [yargitay] (1051 kar.) Yargıtay (Kapatılan) 17. Hukuk Dairesinin 20.11.2019 tarih, 2019/4435 Esas ve 2019/10888 Karar sayılı ilamı ile "davacı sigortalı ile davalı ... şirketi arasındaki ilişki...
+  [yargitay] (994 kar.) Yargıtay Cumhuriyet Başsavcılığı, taraflararın hukuki dinlenme hakkı bağlamında yargılamayı yapan mahkemece tarafların iddia ve savunmaları toplanmak suretiyle duruşma aç...
+En sık silinen KISA satırlar (başlık kalıntıları; asıl hedef bunlardı):
+  x567: Y A R G I T A Y K A R A R I
+  x13: Y A R G I T A Y İ L A M I
+  x7: YARGITAY KARARI
+  x7: T.C. YARGITAY
+  x7: T. C. Y A R G I T A Y
+  x7: Y A R G I T A Y İ L Â M I
+  x3: Yargıtay Dairesi : 19. Ceza Dairesi
+  x2: YARGITAY
+  x2: YARGITAY İLAMI
+  x1: Yargıtay IS.Hukuk Dairesi kararları :15.11.1999 gün ve 1999/4192-4070;
+  x1: Yargıtay Dairesi : 4. Ceza Dairesi
+  x1: Yargıtay Cumhuriyet Başsavcılığı ise 18.07.2014 tarih ve 56363 sayı ile;
+
+======================================================================
+B) TBMM: Başkan/Başkanvekili/Sözcü/Kâtip/Üye kelimelerinin her yerden silinmesi
+======================================================================
+İmza satırı (silinmesi doğru): 26
+Cümle içinde geçen (silinmesi bilgi kaybı): 11
+  [tbmm_kanun_6502_orijinal] ...a Güvenliğini Tehlikeye Atan Mallara İlişkin Üye Ülkelerin Hukuki Düzenlemelerinin Uyumlaştır...
+  [tbmm_kanun_6502_orijinal] ...in ve hızlı çalışacaklardır. İkinci fıkrada, Başkan ve üyelerin hangi kurum ve kuruluş temsilcil...
+  [tbmm_kanun_6502_orijinal] ...a Güvenliğini Tehlikeye Atan Mallara İlişkin Üye Ülkelerin Hukuki Düzenlemelerinin Uyumlaştır...
+  [tbmm_kanun_6502_orijinal] ...mla arz ederim. Hasip Kaplan Şırnak BDP Grup Başkanvekili HAVALE EDİLDİĞİ KOMİSYONLAR (2/109) ESAS San...
+  [tbmm_kanun_6502_orijinal] ...mındadır. Tüketici Sorunları Hakem Heyetleri Başkan ve üyeleri ile raportörlere verilen huzur ha...
+  [tbmm_kanun_6502_orijinal] ...e Demokrasi Partisi Şırnak Milletvekili Grup Başkanvekili Hasip KAPLAN’ın, “Kredi Kartları Faizlerinin...
+  [tbmm_kanun_6502_orijinal] ...a Güvenliðini Tehlikeye Atan Mallara Ýliþkin Üye Ülkelerin Hukuki Düzenlemelerinin Uyumlaþtýr...
+  [tbmm_kanun_6502_orijinal] ...ğrısı üzerine toplanır. toplanır. (5) Kurul, Başkan dâhil en az yedi üyenin (5) Kurul, Başkan dâ...
+
+======================================================================
+C) Mevzuat: 'MADDE n' satırından hemen önce gelen kısa madde başlıklarının silinmesi
+======================================================================
+Silinen madde başlığı: 411 (33 dokümanda)
+En sık silinenler: Tanımlar (x32), Yürürlük (x32), Amaç (x31), Kapsam (x31), Yürütme (x31), Dayanak (x31), Cayma hakkı (x11), Diğer hususlar (x8), Erken ödeme (x6), Geçiş hükmü (x6), Geçiş hükümleri (x5), Ön bilgilendirme (x5)
+Doküman bazında: kanun_6502:52, yon_oyuncak_guvenligi:23, yon_hakem_heyetleri:18, yon_is_yeri_disinda:18, yon_abonelik:16, yon_ticari_reklam:16, yon_cerceve_piyasa_gozetimi:15, yon_deterjanlar:15
+
+======================================================================
+D) Bozuk kodlama taraması (final corpus): Türkçede olmayan ð þ ý Ý Þ Ð harfleri
+======================================================================
+5+ şüpheli karakter içeren kayıt: 0  kaynaklara göre: {}
+
+======================================================================
+E) Düzeltme doğrulaması (data/cleaned üzerinde)
+======================================================================
+Yargıtay: kalan BÜYÜK harfli başlık satırı = 0 (beklenen: ~0)
+Yargıtay: 'Yargıtay ...' ile başlayan 80+ karakterlik paragraf = 71 (beklenen: 80+, eskiden 0)
+Mevzuat: genel madde başlığı satırı (Tanımlar, Yürürlük...) = 188 (beklenen: ~190, eskiden 0)
+TBMM: bozuk kodlama harfi = 0 (beklenen: 0); 'Başkan dâhil' ifadesi = 3 (beklenen: 1+)

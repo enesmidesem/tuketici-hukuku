@@ -1,0 +1,29 @@
+
+# Veri klasörleri GitHub'a yüklenmeyecek
+/data/
+/manuel_duzeltmeler/
+
+# Gizli API anahtarları ve ortam dosyaları
+.env
+*.env
+**/api_key*
+
+# Python geçici dosyaları
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Sanal ortamlar
+.venv/
+venv/
+
+# IDE ayarları
+.vscode/
+.idea/
+
+# Log dosyaları
+reports/*.log
+
+# Önizleme ve geçici raporlar
+reports/*_onizleme.csv
+reports/*_yeni.csv
