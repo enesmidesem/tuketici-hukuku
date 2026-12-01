@@ -127,7 +127,7 @@ Görev türüne göre ayrıntı `INSTRUCTION_CARD.md` içindedir.
 
 ## Veri dosyalarının yeri
 
-`data/` klasörü (ham PDF'ler, ara çıktılar, final veri setleri ve ham instruction üretimleri) depoya konmaz; yerelde proje klasöründe durur ve final dönemi öncesinde Hugging Face'e yüklenecektir. Depoda yalnızca elle hazırlanmış ve yeniden üretilemeyen küçük dosyalar (`data/csv/` altındaki iki tablo, `data/instruction/hedef_dagilim.json`) ve formatı gösteren örnekler (`ornek_veri/`) bulunur. `data/raw`, `data/extracted`, `data/cleaned` ve `data/final` corpus pipeline'ı (1–11. adımlar) ile yeniden üretilebilir. TBMM PDF'leri elle indirildiği için adları `config.yaml`'daki `tbmm` listesindedir. Ham instruction üretimleri (`data/instruction/raw_*.jsonl`) LLM çıktısı olduğundan yeniden üretilemez; bu dosyalar yedeklenmelidir.
+`data/` klasörü (ham PDF'ler, ara çıktılar, final veri setleri ve ham instruction üretimleri) depoya konmaz; yerelde proje klasöründe durur ve final klasörü Hugging Face'e yüklendi. Depoda yalnızca elle hazırlanmış ve yeniden üretilemeyen küçük dosyalar (`data/csv/` altındaki iki tablo, `data/instruction/hedef_dagilim.json`) ve formatı gösteren örnekler (`ornek_veri/`) bulunur. `data/raw`, `data/extracted`, `data/cleaned` ve `data/final` corpus pipeline'ı (1–11. adımlar) ile yeniden üretilebilir. TBMM PDF'leri elle indirildiği için adları `config.yaml`'daki `tbmm` listesindedir. Ham instruction üretimleri (`data/instruction/raw_*.jsonl`) LLM çıktısı olduğundan yeniden üretilemez; bu dosyalar yedeklenmelidir.
 
 ## Lisans
 
